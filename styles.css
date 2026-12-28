@@ -1,0 +1,105 @@
+:root{--pine:#14332c;--crema:#a8683c;--foam:#fff;--mist:#eef1ef;--ink:#1b1a18;--sun:#f6b44b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:300 1.1rem/1.7 Jost,system-ui,sans-serif;color:var(--ink);background:var(--pine)}
+img{max-width:100%;display:block}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.bar{position:fixed;inset:0 0 auto;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.5rem 5vw;background:var(--foam);box-shadow:0 1px 12px #0002}
+.brand img{width:68px;height:68px}
+nav{display:flex;gap:2rem}
+nav a{text-decoration:none;font-weight:400}
+nav a:hover{color:var(--crema)}
+.btn{display:inline-block;margin:.5rem .5rem 0 0;padding:.75rem 1.6rem;border:2px solid var(--sun);border-radius:40px;background:var(--sun);color:var(--ink);text-decoration:none;font-weight:600}
+.btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.btn.small{margin:0;padding:.35rem 1.1rem}
+.hero{min-height:100svh;display:flex;align-items:flex-end;padding:8rem 5vw 4rem;color:#fff;background:linear-gradient(90deg,#0b1d19ee,#0b1d1988 36%,transparent 55%),url(images/patio.jpg) center 30%/cover}
+.hero div{max-width:min(33rem,100%)}
+h1{font-size:clamp(2.8rem,5.5vw,5rem);line-height:1.05;font-weight:600;margin-bottom:1rem}
+h1 span{display:block;font:400 1.15em/1 Sacramento,cursive}
+h2{font-size:clamp(2rem,4vw,3rem);line-height:1.15;font-weight:400;margin-bottom:1rem}
+.status{font-weight:600;margin:1rem 0 .5rem;min-height:1.7em}
+.place{display:grid;grid-template-columns:1.7fr 1fr;align-items:center;background:var(--foam)}
+.place img{width:100%;height:100%;object-fit:cover}
+.note{padding:3rem 4vw}
+.script{font:400 2.4rem/1.2 Sacramento,cursive;color:var(--crema);margin-top:1.5rem}
+.hours{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4rem;padding:6rem 5vw;background:var(--mist)}
+.ring{width:280px;height:280px;border-radius:50%;border:9px solid var(--crema);border-right-color:transparent;transform:rotate(-12deg);display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring>*{transform:rotate(12deg);margin:0}
+table{width:min(100%,30rem);border-collapse:collapse}
+th,td{padding:.7rem .8rem;border-bottom:1px solid #0002;text-align:left;font-weight:300}
+td{text-align:right}
+tr.today{background:var(--pine);color:#fff}
+tr.today th{font-weight:600}
+.contact{display:grid;grid-template-columns:1fr 1.4fr;gap:3rem;padding:6rem 5vw;color:#fff;background:linear-gradient(#14332ce6,#14332cf2),url(images/patio.jpg) center/cover}
+address{font-style:normal;font-size:1.35rem;margin-bottom:1rem}
+.contact p{overflow-wrap:anywhere}
+iframe{width:100%;height:360px;border:0;border-radius:12px}
+footer{text-align:center;padding:1.5rem;color:#fff;font-size:.95rem}
+@media(max-width:760px){
+  nav{gap:1rem;font-size:.95rem}
+  nav a[href*="#"],.bar .btn{display:none}
+  .hero{background:linear-gradient(0deg,#0b1d19f5 30%,#0b1d1933 75%),url(images/patio.jpg) center/cover}
+  .place,.contact{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.roaster{display:flex;flex-direction:column;align-items:center;text-align:center;padding:5rem 5vw 4rem;background:var(--mist);color:var(--ink)}
+.roaster p{font-size:1.25rem;font-weight:400}
+.mark{width:min(330px,80vw);height:auto;margin:1.5rem 0}
+.roaster h2{margin:0;letter-spacing:.04em}
+.roaster .est{font-size:1rem;color:var(--crema)}
+nav a[aria-current]{color:var(--crema);border-bottom:2px solid}
+.menu-page{background:#171716}
+.board{max-width:46rem;margin:0 auto;padding:9rem 6vw 3rem;color:#f4f4ef;text-align:center}
+.board h1{font-weight:400;letter-spacing:.06em}
+.board section{margin-top:3rem}
+.board h2{font-size:clamp(1.6rem,4vw,2.2rem);margin-bottom:.4rem;color:var(--sun)}
+.board ul{list-style:none}
+.board .boxed{border:2px solid #f4f4ef99;padding:2rem 1.5rem}
+.board .fine{margin-top:3rem;font-size:.95rem;opacity:.8}
+.home .hero{flex-direction:column;align-items:center;justify-content:center;text-align:center;background:linear-gradient(#0b1d1999,#0b1d19cc),url(images/patio.jpg) center 35%/cover}
+.seal{width:min(460px,82vw);height:auto;aspect-ratio:1;border-radius:50%;background:#fff;box-shadow:0 0 0 12px #ffffff33,0 30px 60px #0008}
+.home .hero h1{font-size:clamp(1.5rem,3vw,2.3rem);font-weight:400;margin:2.5rem 0 0}
+.home .bar .brand{visibility:hidden}
+.gallery{padding:5rem 5vw;background:var(--foam);text-align:center}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:300px;grid-auto-flow:dense;gap:12px;margin-top:2rem;max-width:1200px;margin-inline:auto}
+.grid>*,.grid a img{width:100%;height:100%;min-width:0;min-height:0;object-fit:cover}
+.grid .wide{grid-column:span 2}.grid .tall{grid-row:span 2}
+.grid a img{object-position:top}
+@media(max-width:760px){.grid{grid-template-columns:1fr 1fr;grid-auto-rows:190px}}
+.grid a.wide{grid-column:1/-1}
+
+/* Front-door photo behind every page */
+body,.menu-page{background:none}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(#0b1d19a6,#0b1d19a6),url(images/storefront.jpg) center/cover}
+.home .hero,.gallery,.find{background:none}
+.gallery,.find{padding:4rem 5vw}
+.gallery h2{color:#fff}
+.hours{background:#eef1eff2;margin:0 5vw;border-radius:20px;padding:4rem 2rem}
+.shots{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:2rem}
+.shots img{width:min(360px,100%);aspect-ratio:4/5;object-fit:cover;border-radius:16px}
+.card{display:grid;grid-template-columns:1fr 1.3fr;gap:2.5rem;max-width:1100px;margin:auto;padding:3rem;background:#14332cf2;color:#fff;border-radius:20px}
+.btn.line{background:transparent;color:#fff;border-color:#fff}
+.roaster{grid-column:1/-1;flex-direction:row;justify-content:center;gap:2rem;flex-wrap:wrap;padding:2rem 0 0;border-top:1px solid #fff4;background:none;color:#fff}
+.roaster .mark{width:170px;margin:0;background:#fff;border-radius:50%}
+.roaster h3{font-size:2rem;font-weight:400}
+.board{max-width:66rem}
+.board header p{font:400 2.4rem Sacramento,cursive}
+.board h1{font-size:clamp(3rem,8vw,5.5rem);text-transform:uppercase;letter-spacing:.2em}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:2rem;text-align:left;color:var(--ink)}
+.menu article{background:#fffdf8;border-radius:18px;padding:2rem;border-top:7px solid var(--crema)}
+.board .menu h2{color:var(--pine);font-weight:600}
+.menu h3{margin-top:1rem;color:var(--crema);font-weight:600}
+.menu .feature{grid-column:1/-1;text-align:center}
+.menu .shot{border-color:var(--sun)}
+.tag{font:400 2rem Sacramento,cursive;color:var(--crema)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem;list-style:none}
+.feature .chips{justify-content:center}
+.chips li{border:1px solid var(--crema);border-radius:30px;padding:.2rem .9rem}
+.menu-page footer .btn{margin-left:.5rem}
+@media(max-width:760px){.card,.menu{grid-template-columns:1fr}.card{padding:1.5rem}}
+/* Find us on the left, Sunergos level with it on the right, map below */
+.card{grid-template-columns:1fr 1fr;align-items:start}
+.card .roaster{grid-column:2;grid-row:1;flex-direction:column;justify-content:flex-start;gap:1rem;padding:0;border:0}
+.card iframe{grid-column:1/-1;grid-row:2}
+@media(max-width:760px){.card{grid-template-columns:1fr}.card .roaster{grid-column:1;grid-row:auto}.card iframe{grid-row:auto}}
